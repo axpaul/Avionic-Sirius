@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/fa9ed08d-94b8-41e5-9444-c8288ee143e9?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # Avionic-Sirius
 *Sirius experimental rocket avionic (On-board electronics), Version 2024 launched at C'space*
 
