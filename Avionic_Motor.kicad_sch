@@ -4657,8 +4657,7 @@
 		)
 		(effects
 			(font
-				(face "Arial")
-				(size 1.6 1.6)
+				(size 1.27 1.27)
 			)
 			(justify left top)
 		)
@@ -4677,8 +4676,7 @@
 		)
 		(effects
 			(font
-				(face "Arial")
-				(size 1.6 1.6)
+				(size 1.15 1.15)
 			)
 			(justify left top)
 		)
@@ -4697,8 +4695,7 @@
 		)
 		(effects
 			(font
-				(face "Arial")
-				(size 1.6 1.6)
+				(size 1.27 1.27)
 			)
 			(justify left top)
 		)
@@ -4717,8 +4714,7 @@
 		)
 		(effects
 			(font
-				(face "Arial")
-				(size 1.6 1.6)
+				(size 1.15 1.15)
 			)
 			(justify left top)
 		)
@@ -4758,8 +4754,7 @@
 		)
 		(effects
 			(font
-				(face "Arial")
-				(size 1.6 1.6)
+				(size 1.27 1.27)
 			)
 			(justify left top)
 		)
@@ -4778,8 +4773,7 @@
 		)
 		(effects
 			(font
-				(face "Arial")
-				(size 1.6 1.6)
+				(size 1.27 1.27)
 			)
 			(justify left top)
 		)
@@ -6722,7 +6716,7 @@
 			)
 		)
 		(property "Value" "INA381A3"
-			(at 55.88 52.324 0)
+			(at 53.34 52.324 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7576,7 +7570,7 @@
 				)
 			)
 		)
-		(property "Value" "0R(NC)"
+		(property "Value" "0R"
 			(at 129.032 48.006 90)
 			(effects
 				(font
@@ -9142,7 +9136,7 @@
 			)
 		)
 		(property "Value" "INA381A3"
-			(at 151.13 52.324 0)
+			(at 148.59 52.324 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11378,7 +11372,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0R(NC)"
+		(property "Value" "0R"
 			(at 31.242 115.57 90)
 			(effects
 				(font
@@ -11762,7 +11756,7 @@
 				)
 			)
 		)
-		(property "Value" "0R(NC)"
+		(property "Value" "0R"
 			(at 33.274 48.006 90)
 			(effects
 				(font
@@ -12083,7 +12077,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0R(NC)"
+		(property "Value" "0R"
 			(at 94.742 115.57 90)
 			(effects
 				(font
@@ -12162,8 +12156,8 @@
 		)
 	)
 	(rectangle
-		(start 203.2 20.32)
-		(end 246.38 48.26)
+		(start 204.47 114.3)
+		(end 247.65 142.24)
 		(stroke
 			(width 0.254)
 			(type dash)
@@ -12175,7 +12169,7 @@
 	)
 	(text "ERC Power Flags"
 		(exclude_from_sim no)
-		(at 205.74 24.13 0)
+		(at 207.01 118.11 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -12187,7 +12181,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 35.56) (xy 214.63 38.1)
+			(xy 215.9 129.54) (xy 215.9 132.08)
 		)
 		(stroke
 			(width 0)
@@ -12197,7 +12191,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 214.63 35.56 0)
+		(at 215.9 129.54 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12205,7 +12199,7 @@
 		(dnp no)
 		(uuid "1f63f8ac-06a6-478e-916d-e4769607389e")
 		(property "Reference" "#PWR097"
-			(at 214.63 35.56 0)
+			(at 215.9 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12214,7 +12208,7 @@
 			)
 		)
 		(property "Value" "VCCM1"
-			(at 214.63 31.75 0)
+			(at 215.9 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12222,7 +12216,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 214.63 35.56 0)
+			(at 215.9 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12231,7 +12225,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 35.56 0)
+			(at 215.9 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12240,7 +12234,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 214.63 35.56 0)
+			(at 215.9 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12262,7 +12256,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 214.63 38.1 180)
+		(at 215.9 132.08 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12270,7 +12264,7 @@
 		(dnp no)
 		(uuid "2af00b5f-73b6-4a74-8e43-1fbdb31bb630")
 		(property "Reference" "#FLG08"
-			(at 214.63 38.1 0)
+			(at 215.9 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12279,7 +12273,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 214.63 41.91 0)
+			(at 215.9 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12287,7 +12281,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 214.63 38.1 0)
+			(at 215.9 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12296,7 +12290,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 38.1 0)
+			(at 215.9 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12305,7 +12299,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 214.63 38.1 0)
+			(at 215.9 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12327,7 +12321,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 35.56) (xy 234.95 38.1)
+			(xy 236.22 129.54) (xy 236.22 132.08)
 		)
 		(stroke
 			(width 0)
@@ -12337,7 +12331,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 234.95 35.56 0)
+		(at 236.22 129.54 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12345,7 +12339,7 @@
 		(dnp no)
 		(uuid "89dee915-f317-409e-95a0-a32894912908")
 		(property "Reference" "#PWR098"
-			(at 234.95 35.56 0)
+			(at 236.22 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12354,7 +12348,7 @@
 			)
 		)
 		(property "Value" "VCCM2"
-			(at 234.95 31.75 0)
+			(at 236.22 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12362,7 +12356,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 35.56 0)
+			(at 236.22 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12371,7 +12365,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 35.56 0)
+			(at 236.22 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12380,7 +12374,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 234.95 35.56 0)
+			(at 236.22 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12402,7 +12396,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 234.95 38.1 180)
+		(at 236.22 132.08 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12410,7 +12404,7 @@
 		(dnp no)
 		(uuid "3c2efcdb-7a02-4bd0-a9a2-47ff48057037")
 		(property "Reference" "#FLG09"
-			(at 234.95 38.1 0)
+			(at 236.22 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12419,7 +12413,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 234.95 41.91 0)
+			(at 236.22 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12427,7 +12421,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 38.1 0)
+			(at 236.22 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12436,7 +12430,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 38.1 0)
+			(at 236.22 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12445,7 +12439,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 234.95 38.1 0)
+			(at 236.22 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
