@@ -1,7 +1,3 @@
-<!-- boardrepo-badge:v1 -->
-[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/fa9ed08d-94b8-41e5-9444-c8288ee143e9?ref=github-readme)
-<!-- /boardrepo-badge:v1 -->
-
 # Avionic-Sirius — MotorShield Controller
 
 *Électronique embarquée (carte actionneur / contrôleur moteurs DC) de la fusée expérimentale **Sirius** — Club **PICAS**, lancée au **C'Space 2024**.*
@@ -14,6 +10,7 @@
 [![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 [![KiLaunch Hardware CI](https://github.com/axpaul/Avionic-Sirius/actions/workflows/kibot.yml/badge.svg)](https://github.com/axpaul/Avionic-Sirius/actions/workflows/kibot.yml)
 [![Portail Fabrication & iBoM](https://img.shields.io/badge/GitHub%20Pages-iBoM%20%7C%20Sch%C3%A9ma%20%7C%20Gerbers-2f81f7?style=flat-square)](https://axpaul.github.io/Avionic-Sirius/)
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/fa9ed08d-94b8-41e5-9444-c8288ee143e9?ref=github-readme)
 
 *CC BY-NC-SA 4.0 — Copyright © 2023–2024 **Paul Miailhe** (Club PICAS), all rights reserved.*
 
