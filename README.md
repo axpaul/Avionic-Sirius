@@ -5,7 +5,14 @@
 # Avionic-Sirius
 *Sirius experimental rocket avionic (On-board electronics), Version 2024 launched at C'space*
 
+![EDA](https://img.shields.io/badge/KiCad-10.0-314CB0?style=flat-square&logo=kicad)
+[![KiLaunch Hardware CI](https://github.com/axpaul/Avionic-Sirius/actions/workflows/kibot.yml/badge.svg)](https://github.com/axpaul/Avionic-Sirius/actions/workflows/kibot.yml)
+[![Portail Fabrication & iBoM](https://img.shields.io/badge/GitHub%20Pages-iBoM%20%7C%20Sch%C3%A9ma%20%7C%20Gerbers-2f81f7?style=flat-square)](https://axpaul.github.io/Avionic-Sirius/)
+
 *CC BY-NC-SA 4.0, Copyright 2023 Miailhe Paul, all rights reserved*
+
+> **Livrables publics (générés automatiquement par [KiLaunch](https://github.com/axpaul/KiLaunch))** :  
+> [Portail complet (iBoM interactive, rendus 3D, stock JLCPCB/LCSC, Gerbers)](https://axpaul.github.io/Avionic-Sirius/) · [Schéma PDF](https://axpaul.github.io/Avionic-Sirius/Schematic/MotorShield-schematic.pdf) · [iBoM interactive](https://axpaul.github.io/Avionic-Sirius/BOM/MotorShield-ibom.html) · [Datasheets locales](Document/Datasheet/)
 
 ![alt tag](https://github.com/axpaul/Avionic-Sirius/blob/fbac212ad1ce0674ffe152965baaea898059b677/Image/Fus%C3%A9e%20exp%C3%A9rimentale%20pour%20le%20C%E2%80%99Space%202024%20(1).png)
 

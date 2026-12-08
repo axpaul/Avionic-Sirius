@@ -1,0 +1,38 @@
+name: KiLaunch Hardware CI
+
+on:
+  push:
+    branches: [ master, main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ master, main ]
+  schedule:
+    # Vérification hebdomadaire du stock JLCPCB / LCSC (lundi 8h UTC)
+    - cron: '0 8 * * 1'
+  workflow_dispatch:
+    inputs:
+      strict_drc:
+        description: 'Bloquer si le DRC PCB remonte des erreurs'
+        type: boolean
+        default: false
+      fail_on_oos:
+        description: 'Bloquer si un composant BOM est à 0 en stock sur LCSC'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  kilaunch:
+    uses: axpaul/KiLaunch/.github/workflows/kicad10-ci.yml@v1
+    with:
+      project_name: MotorShield
+      layers: auto
+      strict_drc: ${{ inputs.strict_drc || false }}
+      fail_on_oos: ${{ inputs.fail_on_oos || false }}
+      publish_pages: true
+      publish_release: true
+      kilaunch_ref: v1

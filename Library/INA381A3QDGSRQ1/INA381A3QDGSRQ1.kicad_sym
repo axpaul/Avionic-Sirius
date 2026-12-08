@@ -15,7 +15,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "INA381A3QDGSRQ1"
+		(property "Value" "INA381A3"
 			(at 29.21 5.08 0)
 			(effects
 				(font
@@ -24,7 +24,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "SOP50P490X110-10N"
+		(property "Footprint" "Package_SO:VSSOP-10_3x3mm_P0.5mm"
 			(at 29.21 -94.92 0)
 			(effects
 				(font
@@ -34,7 +34,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/ina381-q1"
+		(property "Datasheet" "Document/Datasheet/INA381.pdf"
 			(at 29.21 -194.92 0)
 			(effects
 				(font
@@ -44,7 +44,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Current Sense Amplifiers AEC-Q100, 26V, 350kHz current sense amplifier with integrated overcurrent comparator 10-VSSOP -40 to 125"
+		(property "Description" "26V 100V/V Current Sense Amplifier with Overcurrent Comparator, VSSOP-10"
 			(at -0.762 9.398 0)
 			(effects
 				(font
@@ -53,53 +53,30 @@
 				(hide yes)
 			)
 		)
-		(property "Height" "1.1"
-			(at 29.21 -394.92 0)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 				(hide yes)
 			)
 		)
-		(property "Mouser Part Number" "595-INA381A3QDGSRQ1"
-			(at 29.21 -494.92 0)
+		(property "MPN" "INA381A3IDGSR"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 				(hide yes)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/INA381A3QDGSRQ1?qs=vmHwEFxEFR9Jh68CuAopyA%3D%3D"
-			(at 29.21 -594.92 0)
+		(property "LCSC" "C1849466"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Texas Instruments"
-			(at 29.21 -694.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "INA381A3QDGSRQ1"
-			(at 29.21 -794.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
 				(hide yes)
 			)
 		)

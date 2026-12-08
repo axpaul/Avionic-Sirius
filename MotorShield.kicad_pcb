@@ -3123,7 +3123,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7189,7 +7189,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10151,7 +10151,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12446,7 +12446,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13006,7 +13006,7 @@
 				)
 			)
 		)
-		(property "Value" "Polyfuse"
+		(property "Value" "1812L260/16MR"
 			(at 0 2.65 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -14714,7 +14714,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -15518,7 +15518,7 @@
 				)
 			)
 		)
-		(property "Value" "INA381"
+		(property "Value" "INA381A3"
 			(at 0 2.45 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -17250,7 +17250,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -18010,7 +18010,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -18210,7 +18210,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20394,7 +20394,7 @@
 				)
 			)
 		)
-		(property "Value" "INA381"
+		(property "Value" "INA381A3"
 			(at 0 2.45 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -21384,7 +21384,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -21984,7 +21984,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23244,7 +23244,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25412,7 +25412,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25612,7 +25612,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "LED-B"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -26769,7 +26769,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Buzzer"
+		(property "Value" "TMB12A05"
 			(at 3.8 -7.4 180)
 			(layer "B.Fab")
 			(uuid "bf812caa-109c-4702-b109-9a3d6f40aeb4")
