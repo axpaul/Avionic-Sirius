@@ -22,7 +22,7 @@
 > **Livrables publics (générés automatiquement par [KiLaunch](https://github.com/axpaul/KiLaunch))** :  
 > [Portail complet (iBoM interactive, rendus 3D, stock JLCPCB/LCSC, Gerbers)](https://axpaul.github.io/Avionic-Sirius/) · [Schéma PDF](https://axpaul.github.io/Avionic-Sirius/Schematic/MotorShield-schematic.pdf) · [iBoM interactive](https://axpaul.github.io/Avionic-Sirius/BOM/MotorShield-ibom.html) · [Datasheets locales](Document/Datasheet/)
 
-![Fusée expérimentale Sirius — C'Space 2024](Image/Fus%C3%A9e%20exp%C3%A9rimentale%20pour%20le%20C%E2%80%99Space%202024%20(1).png)
+![Fusée expérimentale Sirius — C'Space 2024](Image/Fus%C3%A9e%20exp%C3%A9rimentale%20pour%20le%20C%E2%80%99Space%202024%20%281%29.png)
 
 ---
 
@@ -108,7 +108,7 @@ Le comparateur interne reçoit la référence $V_{\text{CMPREF}} = 3{,}3\text{ V
 
 | Rendu 3D KiCad (MotorShield) | Assemblage 3D avec Nucleo-32 |
 | :---: | :---: |
-| ![Rendu 3D PCB](Image/image%20(1).png) | ![Assemblage 3D Nucleo-32](Image/Assemblage_v10.png) |
+| ![Rendu 3D PCB](Image/image%20%281%29.png) | ![Assemblage 3D Nucleo-32](Image/Assemblage_v10.png) |
 
 | Série de PCB fabriqués | Intégration vol dans la baie Sirius (`NUCLEO-L432KC`) |
 | :---: | :---: |
