@@ -4994,8 +4994,7 @@
 		)
 		(effects
 			(font
-				(face "Arial")
-				(size 1.6 1.6)
+				(size 1.27 1.27)
 			)
 			(justify left top)
 		)
@@ -5014,8 +5013,7 @@
 		)
 		(effects
 			(font
-				(face "Arial")
-				(size 1.6 1.6)
+				(size 1.27 1.27)
 			)
 			(justify left top)
 		)
@@ -5034,8 +5032,7 @@
 		)
 		(effects
 			(font
-				(face "Arial")
-				(size 1.6 1.6)
+				(size 1.27 1.27)
 			)
 			(justify left top)
 		)
@@ -5054,8 +5051,7 @@
 		)
 		(effects
 			(font
-				(face "Arial")
-				(size 1.6 1.6)
+				(size 1.27 1.27)
 			)
 			(justify left top)
 		)
@@ -5074,8 +5070,7 @@
 		)
 		(effects
 			(font
-				(face "Arial")
-				(size 1.6 1.6)
+				(size 1.27 1.27)
 			)
 			(justify left top)
 		)
@@ -5940,7 +5935,7 @@
 				)
 			)
 		)
-		(property "Value" "0R(NC)"
+		(property "Value" "0R"
 			(at 260.35 26.67 0)
 			(effects
 				(font
@@ -6034,7 +6029,7 @@
 				)
 			)
 		)
-		(property "Value" "0R(NC)"
+		(property "Value" "0R"
 			(at 163.83 37.338 90)
 			(effects
 				(font
@@ -6128,7 +6123,7 @@
 				)
 			)
 		)
-		(property "Value" "0R(NC)"
+		(property "Value" "0R"
 			(at 190.5 26.67 0)
 			(effects
 				(font
@@ -6353,7 +6348,7 @@
 				)
 			)
 		)
-		(property "Value" "0R(NC)"
+		(property "Value" "0R"
 			(at 262.89 41.656 90)
 			(effects
 				(font
@@ -7637,7 +7632,7 @@
 				)
 			)
 		)
-		(property "Value" "0R(NC)"
+		(property "Value" "0R"
 			(at 164.084 32.258 90)
 			(effects
 				(font
@@ -7796,7 +7791,7 @@
 				)
 			)
 		)
-		(property "Value" "0R(NC)"
+		(property "Value" "0R"
 			(at 233.934 32.258 90)
 			(effects
 				(font
@@ -11160,7 +11155,7 @@
 				)
 			)
 		)
-		(property "Value" "0R(NC)"
+		(property "Value" "0R"
 			(at 193.04 41.656 90)
 			(effects
 				(font
@@ -13050,7 +13045,7 @@
 				)
 			)
 		)
-		(property "Value" "0R(NC)"
+		(property "Value" "0R"
 			(at 233.68 37.338 90)
 			(effects
 				(font

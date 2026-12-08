@@ -13006,7 +13006,7 @@
 				)
 			)
 		)
-		(property "Value" "1812L260/16MR"
+		(property "Value" "2.6A 16V"
 			(at 0 2.65 180)
 			(layer "F.Fab")
 			(hide yes)
